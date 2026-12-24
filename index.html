@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Espere! Adicione o módulo TV Não Liga</title>
+<style>
+body{margin:0;background:#f1f5f9;color:#0f172a;font:17px/1.55 system-ui,sans-serif;text-align:center}
+.bar{background:#facc15;font-weight:800;padding:10px}
+section{max-width:680px;margin:auto;padding:24px 16px}
+.hero{background:#1d4ed8;color:#fff}
+h1{font-size:2rem;line-height:1.15;margin:0 0 12px}h2{font-size:1.45rem;line-height:1.2}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.card{background:#fff;border:1px solid #dbe3ee;border-radius:14px;padding:10px;font-weight:700}
+svg{width:100%;height:auto}
+ul{text-align:left;list-style:none;padding:0}li{padding:7px 0}li::before{content:"✅ "}
+.offer{background:#fff;border:3px solid #1d4ed8;border-radius:18px;padding:20px 16px}
+.price{font-size:3.4rem;font-weight:900;color:#1d4ed8;line-height:1}
+a.cta{display:block;background:#15803d;color:#fff;font-weight:900;text-decoration:none;border-radius:14px;padding:18px;font-size:1.2rem;margin-top:14px}
+.no{background:none;border:0;color:#475569;text-decoration:underline;font:inherit;font-size:.9rem;margin-top:16px;cursor:pointer}
+#down[hidden]{display:none}
+</style></head><body>
+<div class="bar">⚠️ Não feche esta página: falta um passo para completar a sua bancada</div>
+<div class="hero"><section>
+<h1>“Não liga mais.” E agora, você vai trocar placa no chute?</h1>
+<p>Seu TV Display Max cuida dos defeitos de tela. Quando a TV nem acende, você precisa de outro roteiro.</p>
+</section></div>
+<section>
+<h2>Reconhece alguma destas na sua bancada?</h2>
+<div class="grid" id="g"></div>
+<h2>Cada peça comprada errada sai do seu bolso</h2>
+<p>Placa que não resolve, frete perdido, cliente esperando e a sua reputação em jogo. <strong>Teste antes de comprar.</strong></p>
+<h2>Módulo TV Não Liga: siga o sintoma, faça o teste, encontre o caminho</h2>
+<ul>
+<li>6 sintomas com testes em ordem, para marcar enquanto trabalha</li>
+<li>Mapa ilustrativo da placa, destacando onde investigar</li>
+<li>Tabela de tensões de referência</li>
+<li>Roteiro para separar defeito de fonte e de placa principal</li>
+<li>Orientações de segurança antes de encostar a ponteira</li>
+</ul>
+<div class="offer">
+<p><strong>Adicione agora ao seu pedido</strong></p>
+<div class="price">R$ 17,90</div>
+<p>Pagamento único. Uma placa comprada errada pode custar bem mais que isso.</p>
+<a class="cta" href="LINK_CHECKOUT_1790">SIM! QUERO PARAR DE CHUTAR</a>
+<button class="no" id="nao">Não, prefiro seguir sem o roteiro</button>
+</div>
+<div class="offer" id="down" hidden>
+<h2>Calma! Leve o essencial por menos</h2>
+<p>Só os testes por sintoma e a segurança, sem o mapa e a tabela de tensões.</p>
+<div class="price">R$ 9,90</div>
+<a class="cta" href="LINK_CHECKOUT_990">QUERO O ESSENCIAL</a>
+<p><a href="LINK_ACESSO">Não, ir para o meu acesso</a></p>
+</div>
+<p style="font-size:.85rem">Material de apoio ao diagnóstico para quem já tem noções de eletrônica. Não substitui o manual de serviço e não garante o reparo.</p>
+</section>
+<script>
+const s=["Totalmente morta","LED aceso, não liga","Trava na logo","LED piscando","Desliga sozinha","Placa sem reação"];
+const d=['','<circle cx="60" cy="54" r="4" fill="#ef4444"/>','<text x="60" y="38" fill="#fff" font-size="13" text-anchor="middle">LOGO ↻</text>','<circle cx="60" cy="34" r="9" fill="#ef4444"/>','<text x="60" y="38" fill="#facc15" font-size="13" text-anchor="middle">⏱ OFF</text>','<rect x="32" y="16" width="56" height="34" fill="#15803d"/><rect x="50" y="25" width="20" height="16" fill="#94a3b8"/>'];
+document.getElementById("g").innerHTML=s.map((n,i)=>`<div class="card"><svg viewBox="0 0 120 76" aria-hidden="true"><rect x="4" y="2" width="112" height="64" rx="5" fill="#05070c" stroke="#64748b" stroke-width="3"/><path d="M40 74h40M60 66v8" stroke="#64748b" stroke-width="3"/>${d[i]}</svg>${n}</div>`).join("");
+document.getElementById("nao").onclick=()=>{const e=document.getElementById("down");e.hidden=false;e.scrollIntoView({behavior:"smooth"})};
+</script></body></html>
